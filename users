@@ -1,0 +1,5 @@
+user
+
+GET http://localhost:3000/user/ greeting
+POST http://localhost:3000/user/ registering user
+DELETE http://localhost:300/user/ 
